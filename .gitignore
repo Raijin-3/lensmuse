@@ -1,0 +1,112 @@
+# -----------------------------
+# Node / package managers
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Yarn Berry (v2+) – commit releases/plugins/sdks/versions, ignore the rest
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+# (Keep your lockfile: package-lock.json / yarn.lock / pnpm-lock.yaml)
+
+# -----------------------------
+# Next.js build artifacts
+# -----------------------------
+.next/
+.next/cache/
+out/                 # next export output (ignore unless you deploy from git)
+.vercel/             # Vercel local project/linking metadata
+
+# -----------------------------
+# TypeScript
+# -----------------------------
+*.tsbuildinfo
+
+# -----------------------------
+# Env files
+# -----------------------------
+.env
+.env.*               # base envs (commit .env.example instead)
+.env.local
+.env.*.local
+!.env.example
+!.env*.example
+!.env.template
+!.env.sample
+
+# -----------------------------
+# Logs & coverage
+# -----------------------------
+logs/
+*.log
+*.log.*
+coverage/
+.nyc_output/
+
+# -----------------------------
+# Testing & e2e
+# -----------------------------
+# Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Playwright
+playwright-report/
+test-results/
+
+# -----------------------------
+# Tooling caches
+# -----------------------------
+.eslintcache
+.stylelintcache
+.turbo/
+.nx/
+dist/                # if you compile libs with tsc
+.tmp/
+tmp/
+temp/
+.cache/
+
+# -----------------------------
+# Editor / OS junk
+# -----------------------------
+# VS Code (ignore full folder or selectively allow files below)
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Storybook (if used)
+# -----------------------------
+storybook-static/
+
+# -----------------------------
+# Images / design tools
+# -----------------------------
+*.sketch
+*.fig
+*.psd
+
+# -----------------------------
+# Notes
+# -----------------------------
+# Keep next-env.d.ts (Next.js generates it; it SHOULD be committed)
+# Do not ignore lockfiles (yarn.lock / package-lock.json / pnpm-lock.yaml)
